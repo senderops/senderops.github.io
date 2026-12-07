@@ -9,4 +9,6 @@ I'm Saurav. I write up what I learn about cold email, outbound and the tools tha
 
 - **[Cold Email Deliverability Notes](/awesome-cold-email-deliverability/)** - Guides on domains, DNS, warmup, sending limits and fixing spam problems, plus a [tool list on GitHub](https://github.com/senderops/awesome-cold-email-deliverability).
 
+- **[EOY, Christmas and New Year Deals 2026](/EOY-Christmas-newyear-email-marketing-tools-deal-2026/)** - Year-end deals on email marketing, cold email, deliverability, sales and outbound tools, each one checked on the vendor's own site.
+
 More soon.
