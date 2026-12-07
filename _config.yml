@@ -1,0 +1,15 @@
+title: senderops
+description: Notes, lists and guides on cold email, outbound and the tools around it, by Saurav Singh.
+author: Saurav Singh
+url: "https://senderops.github.io"
+baseurl: ""
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+webmaster_verifications:
+  google: xQhP0Fu7Ce_vvkIdlwSDJC4C3X_H9-jV9dnp-UlfE8Q
+
+exclude:
+  - README.md
