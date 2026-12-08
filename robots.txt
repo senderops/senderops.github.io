@@ -1,0 +1,10 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: {{ site.url }}/awesome-cold-email-deliverability/sitemap.xml
+Sitemap: {{ site.url }}/EOY-Christmas-newyear-email-marketing-tools-deal-2026/sitemap.xml

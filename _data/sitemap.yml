@@ -1,0 +1,20 @@
+# Every page on senderops.github.io, including the project sites.
+# Add new pages here when a new project goes live.
+- loc: /
+  lastmod: 2026-12-08
+- loc: /awesome-cold-email-deliverability/
+  lastmod: 2026-12-08
+- loc: /awesome-cold-email-deliverability/domains-and-mailboxes/
+  lastmod: 2026-12-07
+- loc: /awesome-cold-email-deliverability/dns-setup/
+  lastmod: 2026-12-07
+- loc: /awesome-cold-email-deliverability/warmup/
+  lastmod: 2026-12-08
+- loc: /awesome-cold-email-deliverability/sending-limits/
+  lastmod: 2026-12-07
+- loc: /awesome-cold-email-deliverability/going-to-spam/
+  lastmod: 2026-12-07
+- loc: /awesome-cold-email-deliverability/about/
+  lastmod: 2026-12-07
+- loc: /EOY-Christmas-newyear-email-marketing-tools-deal-2026/
+  lastmod: 2026-12-08
